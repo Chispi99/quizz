@@ -1,0 +1,51 @@
+[
+    {
+        "pregunta": "Qué tipos son débiles contra el fuego?",
+        "opciones": ["agua, planta, eléctrico y hada", "planta, bicho, hielo y acero", "tierra, acero, lucha y normal", "Bicho, hielo, volador, acero"],
+        "correcta": "1"
+    },
+
+    {
+        "pregunta": "Contra qué tipos es efectivo el tipo bicho?",
+        "opciones": ["planta, psíquico y siniestro", "siniestro, fantasma y veneno", "fuego, volador y roca", "agua, planta y tierra"],
+        "correcta": "0"
+    },
+
+    {
+        "pregunta": "Qué tipo es inmune al tipo eléctrico?",
+        "opciones": ["tierra", "volador", "acero", "roca"],
+        "correcta": "0"
+    },
+
+    {
+        "pregunta": "Qué tipos son resistentes al tipo hada?",
+        "opciones": ["lucha, bicho y siniestro", "veneno, acero y fuego", "dragón, planta y agua", "acero, veneno y lucha"],
+        "correcta": "1"
+    },
+
+    {
+        "pregunta": "Cuáles son los tipos que resiste el tipo psiquico?",
+        "opciones": ["fantasma y siniestro", "lucha y acero", "veneno y hada", "lucha y psiquico"],
+        "correcta": "3"
+    },
+    {
+        "pregunta": "Si tengo un dragonite teratipo dragón, que potencia tendra si uso el movimiento garra dragón",
+        "opciones": ["x1", "x1.5", "x2", "x0.5"],
+        "correcta": "2"
+    },
+    {
+        "pregunta": "El pokemon Eelektross es inmune al tipo...",
+        "opciones": ["agua", "eléctrico", "tierra", "ninguno"],
+        "correcta": "2"
+    },
+    {
+        "pregunta": "Agumon es ",
+        "opciones": ["normal, roca, acero, hielo y siniestro", "planta, veneno, hada y bicho", "fuego, agua, volador y psíquico", "roca, tierra, veneno y fantasma"],
+        "correcta": "0"
+    }
+
+
+
+
+
+] 
