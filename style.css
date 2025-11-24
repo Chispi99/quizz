@@ -1,13 +1,15 @@
 body {
     font-family: Arial, sans-serif;
-    background: #f2f2f2;
+    background: url('pokemon_tabla_tipos_elementos.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
     display: flex;
     justify-content: center;
     padding: 20px;
 }
 
 .quiz-container {
-    background: white;
+     background: #fcfcfc;
     padding: 20px;
     max-width: 500px;
     width: 100%;
@@ -31,7 +33,7 @@ h1 {
     border: none;
     border-radius: 5px;
     background: #3498db;
-    color: white;
+    color: rgb(255, 255, 255);
     cursor: pointer;
     transition: .3s;
 }
@@ -53,13 +55,14 @@ h1 {
     width: 100%;
     padding: 10px;
     background: #8e44ad;
-    color: white;
+    color: rgb(255, 255, 255);
     border: none;
     border-radius: 5px;
     cursor: pointer;
 }
 
 .resultado {
+    background-color: #2ecc71;
     text-align: center;
     margin-top: 20px;
     font-size: 22px;

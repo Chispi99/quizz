@@ -1,6 +1,6 @@
 let preguntas = [];
-let preguntaActual = 0;
-let puntuacion = 0;
+    let preguntaActual = 0;
+    let puntuacion = 0;
 
 // Cargar el JSON
 fetch("script.json")
@@ -8,6 +8,7 @@ fetch("script.json")
   .then(data => {
     preguntas = data;
     mostrarPregunta();
+
   });
 
 // Mostrar pregunta
@@ -20,7 +21,7 @@ function mostrarPregunta() {
     const contenedorRespuestas = document.getElementById("respuestas");
     contenedorRespuestas.innerHTML = "";
 
-    p.respuestas.forEach((res, index) => {
+    p.opciones.forEach((res, index) => {
         const boton = document.createElement("button");
         boton.innerText = res;
         boton.classList.add("btn-respuesta");
@@ -31,13 +32,32 @@ function mostrarPregunta() {
     document.getElementById("btn-siguiente").style.display = "none";
 }
 
+// crear elementos para todas las preguntas
+//data.forEach((item, index) => {
+//    const boton = document.createElement("button");
+//    boton.innerText = `Pregunta ${index + 1}`;
+//    boton.classList.add("btn-pregunta");
+//    boton.onclick = () => {
+//        preguntaActual = index;
+//        mostrarPregunta();
+//    };
+//    document.getElementById("lista-preguntas").appendChild(boton);
+//});
+
+//obtener la clave de la respuesta correcta
+const obtenerClaveRespuestaCorrecta = (pregunta) => {
+    return pregunta.respuestas[pregunta.correcta];
+}
+
+// Seleccionar respuesta
+
 function seleccionarRespuesta(indice) {
     const p = preguntas[preguntaActual];
     const botones = document.querySelectorAll(".btn-respuesta");
 
     botones.forEach(boton => boton.disabled = true);
 
-    if (indice === p.correcta) {
+    if (indice == p.correcta) {
         botones[indice].classList.add("correcta");
         puntuacion++;
     } else {

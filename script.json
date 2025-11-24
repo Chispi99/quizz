@@ -39,8 +39,18 @@
         "correcta": "2"
     },
     {
-        "pregunta": "Agumon es ",
-        "opciones": ["normal, roca, acero, hielo y siniestro", "planta, veneno, hada y bicho", "fuego, agua, volador y psíquico", "roca, tierra, veneno y fantasma"],
+        "pregunta": "Agumon es debil al tipo...",
+        "opciones": ["dragón, hada, hielo", "volador, hada, psiquico", "agua, planta, lucha, tierra y acero", "ningún tipo"],
+        "correcta": "3"
+    },
+    {
+        "pregunta": "Existe alguna combinación de tipos con 3 debilidades por 4",
+        "opciones": ["No", "Si", "Si pero no hay pokemons con dicha combinación", "Digimon les robó la idea"],
+        "correcta": "0"
+    },
+    {
+        "pregunta": "De que forma podría haber un pokemon con 3 debilidades por 4?",
+        "opciones": ["De ninguna, es imposible ", "Que un pokemon Acero y Roca tenga la habilidad peluche", "Que un pokemon planta y bicho tenga teratipo fuego", "Con cambio color ya que añade un tipo extra"],
         "correcta": "0"
     }
 
